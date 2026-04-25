@@ -145,6 +145,10 @@ public abstract class Produto implements Comparable<Produto>{
     	
     	return produto;
     }
+
+    public String getNome() {
+        return descricao;
+    }
     	
     /**
      * Gera uma linha de texto a partir dos dados do produto.

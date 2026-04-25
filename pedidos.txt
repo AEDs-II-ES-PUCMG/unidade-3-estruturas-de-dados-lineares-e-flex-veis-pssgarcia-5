@@ -1,0 +1,16 @@
+Número do pedido: 01
+Data do pedido: 24/04/2026
+Pedido com 2 produtos.
+Produtos no pedido:
+NOME: Mouse: R$ 65,00
+NOME: Teclado: R$ 150,00
+Pedido pago à vista. Percentual de desconto: 15,00%
+Valor total do pedido: R$ 182,75
+Número do pedido: 02
+Data do pedido: 24/04/2026
+Pedido com 2 produtos.
+Produtos no pedido:
+NOME: Monitor: R$ 1.080,00
+NOME: Cabo HDMI: R$ 42,00
+Pedido pago parcelado.
+Valor total do pedido: R$ 1122,00

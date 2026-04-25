@@ -53,8 +53,44 @@ public class Pilha<E> {
 	 * @throws IllegalArgumentException se a pilha não contém numItens elementos.
 	 */
 	public Pilha<E> subPilha(int numItens) {
-		
-		// TODO
-		return null;
+		if (numItens < 0) {
+			throw new IllegalArgumentException("numItens não pode ser negativo.");
+		}
+
+		Pilha<E> temp = new Pilha<>();
+		Pilha<E> resultado = new Pilha<>();
+
+		int contador = 0;
+		while (!this.vazia() && contador < numItens) {
+			temp.empilhar(this.desempilhar());
+			contador++;
+		}
+
+		while (!temp.vazia()) {
+			E item = temp.desempilhar();
+			this.empilhar(item);      
+			resultado.empilhar(item); 
+		}
+
+		return resultado;
 	}
+
+	public void mostrar() {
+        Pilha<E> aux = new Pilha<>();
+
+        if (this.vazia()) {
+            System.out.println("(vazia)");
+            return;
+        }
+
+        while (!this.vazia()) {
+            E item = this.desempilhar();
+            System.out.println(item);
+            aux.empilhar(item);
+        }
+
+        while (!aux.vazia()) {
+            this.empilhar(aux.desempilhar());
+        }
+    }
 }
